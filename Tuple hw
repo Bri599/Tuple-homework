@@ -1,0 +1,9 @@
+Group_A=("Amazing group",5,"16/02", "Place 1", "Gold medal")
+Group_B=("Basic group",7,"14/03", "Place 2", "Bronze medal")
+Group_C=("Curious group",4,"28/11","Place 3","Silver medal")
+Group_D=("Dumb group",3,"02/05","Place 4","No medal")
+Group_E=("Effort group",6,"22/04","Place 5","Participation medal")
+print(Group_A)
+for c in Group_A,Group_B,Group_C,Group_D,Group_E:
+    print(c,end =' ')
+group_name,group_size,Competion_date,Competion_location,Medal_type=Group_A,Group_B,Group_C,Group_D,Group_E
